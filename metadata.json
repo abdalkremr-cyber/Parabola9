@@ -1,0 +1,6 @@
+{
+  "name": "مختبر التربيعية",
+  "description": "مختبر الدالة التربيعية – الصف التاسع: اكتشف، جرّب، استنتج، أتقن. منصة تعليمية تفاعلية بالعربية (RTL) وفق منهاج משבצת، إعداد وإشراف: المعلمة رسمية حجاجرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
